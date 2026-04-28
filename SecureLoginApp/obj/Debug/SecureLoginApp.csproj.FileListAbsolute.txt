@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\bin\Debug\SecureLoginApp.exe.config
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\bin\Debug\SecureLoginApp.exe
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\bin\Debug\SecureLoginApp.pdb
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\obj\Debug\SecureLoginApp.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\obj\Debug\SecureLoginApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\obj\Debug\SecureLoginApp.exe
+C:\Users\User\Desktop\SecureLoginApp\SecureLoginApp\obj\Debug\SecureLoginApp.pdb
